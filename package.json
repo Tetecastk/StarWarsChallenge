@@ -34,6 +34,15 @@
   "overrides": {
     "react-dev-utils": {
       "cross-spawn": "7.1.2"
+    },
+    "jest-haste-map": {
+      "fsevents": "1.2.13"
+    },
+    "watchpack": {
+      "fsevents": "1.2.13"
+    },
+    "webpack-dev-server": {
+      "fsevents": "1.2.13"
     }
   }
 }
